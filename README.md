@@ -1,6 +1,13 @@
 # Obydullah Fashion Store Core
 
-[![WordPress](https://img.shields.io/badge/WordPress-6.2%2B-blue?logo=wordpress&logoColor=white)](https://wordpress.org/) [![PHP](https://img.shields.io/badge/PHP-8.0%2B-777BB4?logo=php&logoColor=white)](https://www.php.net/) [![License](https://img.shields.io/badge/License-GPLv2%2F3-green.svg)](https://www.gnu.org/licenses/gpl-2.0.html) [![Version](https://img.shields.io/badge/version-1.0.1-orange.svg)](https://wordpress.org/plugins/obydullah-fashion-store-core/) [![WordPress Plugin](https://img.shields.io/badge/WordPress%20Plugin-Download-brightgreen?logo=wordpress&logoColor=white)](https://wordpress.org/plugins/obydullah-fashion-store-core/)
+[![Download from WordPress.org](https://img.shields.io/badge/Download-WordPress.org-%230645ad?logo=wordpress&logoColor=white)](https://wordpress.org/plugins/obydullah-fashion-store-core/)
+
+📌 **Download the latest stable release:** https://wordpress.org/plugins/obydullah-fashion-store-core/
+
+![PHP](https://img.shields.io/badge/PHP-8.0-777BB4?logo=php&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-7.2-21759B?logo=wordpress&logoColor=white)
+![License](https://img.shields.io/badge/License-GPLv2-orange)
+![Version](https://img.shields.io/badge/Version-1.0.1-informational)
 
 A WordPress plugin that provides core content management functionality for the Obydullah Fashion Store theme, including hero sliders, testimonials, and footer settings.
 

@@ -6,7 +6,7 @@
  * Author:      Shaik Obydullah
  * Author URI:  https://obydullah.com
  * Text Domain: obydullah-fashion-store-core
- * Requires at least: 6.2
+ * Requires at least: 6.5
  * Requires PHP: 8.0
  * License: GPL v2 or later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -371,7 +371,8 @@ function ofsc_testimonial_details_callback( $post ) {
     <select name="ofsc_testimonial_rating" id="ofsc_testimonial_rating" class="widefat">
         <?php for ( $i = 5; $i >= 1; $i-- ) : ?>
         <option value="<?php echo esc_attr( $i ); ?>" <?php selected( $rating, $i ); ?>><?php echo esc_html( $i ); ?>
-            <?php esc_html_e( 'Star' , 'obydullah-fashion-store-core' ); ?><?php echo esc_html( $i > 1 ? 's' : '' ); ?></option>
+            <?php esc_html_e( 'Star' , 'obydullah-fashion-store-core' ); ?><?php echo esc_html( $i > 1 ? 's' : '' ); ?>
+        </option>
         <?php endfor; ?>
     </select>
 </p>
